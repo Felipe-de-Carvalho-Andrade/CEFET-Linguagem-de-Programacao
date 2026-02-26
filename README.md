@@ -1,2 +1,3 @@
-# LP---CEFETMG
-Repositório contendo os códigos desenvolvidos na disciplina de Laboratório de Linguagem de Programação (LLP), referente ao 2º ano do curso de Redes de Computadores.
+Este repositório contém os programas desenvolvidos na disciplina Laboratório de Linguagem de Programação (LLP) do curso de Redes de Computadores no CEFET-MG.
+
+Todas as implementações foram feitas em Java, utilizando conceitos de programação estruturada e programação orientada a objetos (POO), de acordo com o nível atingido no curso.
