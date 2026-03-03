@@ -232,7 +232,7 @@ Este repositório consolida a evolução no desenvolvimento de software em Java,
 
 ---
 
-## 👨‍💻 Autor
+## 👨‍💻 Felipe de Carvalho Andrade
 
 Desenvolvido como parte das atividades da disciplina **Laboratório de Linguagem de Programação (LLP)**  
 Curso de Redes de Computadores – **CEFET-MG**
