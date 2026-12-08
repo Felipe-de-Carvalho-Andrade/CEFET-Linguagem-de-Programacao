@@ -1,0 +1,16 @@
+# Maven build output
+**/target/
+**/.vscode/
+
+# Compiled Java files
+*.class
+
+# Logs
+*.log
+
+# IDE metadata
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
